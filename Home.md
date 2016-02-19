@@ -4,9 +4,23 @@ TODO
 
 [Libftdi](http://www.intra2net.com/en/developer/libftdi/)  
 
-git clone git://developer.intra2net.com/libftdi  
-cd libftdi  
-mkdir build  
-cd build  
+# Normal compilation
+$ git clone git://developer.intra2net.com/libftdi  
+$ cd libftdi  
+$ mkdir build  
+$ cd build  
+$ cmake ..
+$ cd examples
+$ ./find_all
+Number of FTDI devices found: 0
+(icestick inserted)
+$ ./find_all
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Lattice, Description: Lattice FTUSB Interface Cable
+
+# Cross compilation
+
+
 
 
