@@ -6,4 +6,8 @@ TODO
 [libftdi github](https://github.com/legege/libftdi)  
 
 git clone https://github.com/legege/libftdi.git
+cd libftdi
+mkdir build
+cd build
+
 
