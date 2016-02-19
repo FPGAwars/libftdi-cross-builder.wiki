@@ -20,6 +20,7 @@ Checking device: 0
 Manufacturer: Lattice, Description: Lattice FTUSB Interface Cable
 
 # Cross compilation
+$ cmake -DCMAKE_INSTALL_PREFIX="$HOME/.win" ..
 
 
 
