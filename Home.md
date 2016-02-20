@@ -36,5 +36,5 @@ $ cmake  -DCMAKE_TOOLCHAIN_FILE=toolchain-mingw32.cmake  -DCMAKE_INSTALL_PREFIX=
 
 Compiling the example (find_all):
 
-x86_64-w64-mingw32-gcc find_all.c -o find_all -I ../src -L $HOME/.win/lib -L $HOME/.win/libusb/lib -static -lftdi1 -lusb-1.0
+x86_64-w64-mingw32-gcc find_all.c -o find_all.exe -I ../src -L $HOME/.win/lib -L $HOME/.win/libusb/lib -static -lftdi1 -lusb-1.0
 
