@@ -5,6 +5,7 @@ TODO
 [Libftdi](http://www.intra2net.com/en/developer/libftdi/)  
 
 # Normal compilation
+$ sudo apt-get install cmake
 $ git clone git://developer.intra2net.com/libftdi  
 $ cd libftdi  
 $ mkdir build  
