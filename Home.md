@@ -32,8 +32,9 @@ Manufacturer: Lattice, Description: Lattice FTUSB Interface Cable
 
 $ sudo apt-get install mingw-w64 mingw-w64-tools
 
+$ cmake  -DCMAKE_TOOLCHAIN_FILE=toolchain-mingw32.cmake ..
 
-$ cmake -DCMAKE_INSTALL_PREFIX="$HOME/.win" -DCMAKE_TOOLCHAIN_FILE=Toolchain-mingw32.cmake -DCMAKE_INSTALL_PREFIX=/home/obijuan/.win ..
+-DCMAKE_INSTALL_PREFIX="$HOME/.win" 
 
 
 
