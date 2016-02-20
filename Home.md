@@ -10,12 +10,15 @@ $ cd libftdi
 $ mkdir build  
 $ cd build  
 $ cmake ..  
-$ cd examples 
-``` 
+$ cd examples  
+
+``` bash 
 $ ./find_all  
 Number of FTDI devices found: 0
+```
 (icestick inserted)
 
+```bash
 $ ./find_all
 Number of FTDI devices found: 1
 Checking device: 0
