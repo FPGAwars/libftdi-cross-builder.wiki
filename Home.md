@@ -38,3 +38,22 @@ Compiling the example (find_all):
 
 x86_64-w64-mingw32-gcc find_all.c -o find_all.exe -I ../src -L $HOME/.win/lib -L $HOME/.win/libusb/lib -static -lftdi1 -lusb-1.0
 
+# Problems
+
+When executing the find_all.exe (static version) with the icestick board connected, this error message is generated:
+
+```
+C:\Users\startic>find_all.exe
+Number of FTDI devices found: 1
+checking device: 0
+ftdi_usb_get_strings failed: -4 (libusb_open() failed)
+
+C:\Users\startic>
+```
+Reading this:
+https://www.ruby-forum.com/topic/3961426
+It seems there is a window driver problem. They suggest to use the application libwdi to load the proper windows drivers
+
+This application is located here:
+https://github.com/pbatard/libwdi
+
