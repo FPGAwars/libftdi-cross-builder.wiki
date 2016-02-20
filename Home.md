@@ -5,7 +5,9 @@ TODO
 [Libftdi](http://www.intra2net.com/en/developer/libftdi/)  
 
 # Normal compilation
-$ sudo apt-get install cmake  
+
+
+$ sudo apt-get install cmake libusb-1.0-0-dev build-essential git-core  
 $ git clone git://developer.intra2net.com/libftdi  
 $ cd libftdi  
 $ mkdir build  
