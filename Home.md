@@ -6,6 +6,16 @@
 
 We will compiled it for Windows machines, from a Linux computer. The package **libftdi-windows-1.tar.gz** will be generated, as well as the **find_all.exe** program example for testing
 
+# Cross-compiling the libusb library
+
+It has been tested on a **Ubuntu 15.10** machine
+
+Follow these steps:
+
+* **Clone the libftdi-cross-builder repo**:
+
+
+
 ***
 
 # DRAFTs
