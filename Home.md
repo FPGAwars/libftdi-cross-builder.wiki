@@ -60,4 +60,8 @@ https://github.com/pbatard/libwdi
 # Notes
 
 Connecting a zum board
+```
+$ lsusb | grep FT
+Bus 001 Device 010: ID 0403:6001 Future Technology Devices International, Ltd FT232 USB-Serial (UART) IC
+```
 
