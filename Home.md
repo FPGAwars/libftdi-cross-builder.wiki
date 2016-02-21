@@ -91,5 +91,15 @@ https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup
 
 http://zadig.akeo.ie/
 
-I download (update 2016.01.22) zadig for windows vista or later: zadig_2.2.exe
+I download (update 2016.01.22) zadig for windows vista or later: zadig_2.2.exe  
+I follow the instructions. I install the libusbK driver  
+Then i run find_all again:
 
+```
+$ ./find_all.exe
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: FTDI, Description: FT232R USB UART
+```
+
+GENIAL!!!!!!!!!!!!!!!!  :-)  
