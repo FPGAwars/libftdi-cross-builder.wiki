@@ -87,5 +87,7 @@ I am going to follow these adafruits intructions:
 
 https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup
 
+* Step 1: Download the zadig software:
 
+http://zadig.akeo.ie/
 
