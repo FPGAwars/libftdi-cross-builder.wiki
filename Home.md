@@ -108,3 +108,13 @@ GENIAL!!!!!!!!!!!!!!!!  :-)
 
 Desconecto la zum y voy a probar lo mismo pero con la icestick
 
+```
+$ lsusb | grep FT
+Bus 001 Device 011: ID 0403:6010 Future Technology Devices International, Ltd FT2232C Dual USB-UART/FIFO IC
+```
+Lanzamos máquina virtual:
+
+```
+$ bash windows.sh 1 11
+```
+
