@@ -83,7 +83,7 @@ Initially no devices are listed. Select the **option** menu and click on the "**
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-6.png)
 
-
+In this example, **11 devices** have been found. Now click on the driver bar and select "**Lattice FTUSB Interface cable (Interface 0)**"
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-7.png)
 
