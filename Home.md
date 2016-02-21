@@ -28,19 +28,21 @@ $ bash crossbuild.sh
 ```
 After some time, the package **libftdi-windows-1.tar.gz** will be generated in working directory, as well as the **find_all.exe** testing program
 
+# Testing on Windows 7
+
+## Driver installation
+
+## Running find_all.exe program
+
+# Links
+
+
+
+
+
 ***
 
-# DRAFTs
-# Normal compilation
 
-
-$ sudo apt-get install cmake libusb-1.0-0-dev build-essential git-core  
-$ git clone git://developer.intra2net.com/libftdi  
-$ cd libftdi  
-$ mkdir build  
-$ cd build  
-$ cmake ..  
-$ cd examples  
 
 ``` bash 
 $ ./find_all  
