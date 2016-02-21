@@ -91,3 +91,5 @@ https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup
 
 http://zadig.akeo.ie/
 
+I download (update 2016.01.22) zadig for windows vista or later: zadig_2.2.exe
+
