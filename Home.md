@@ -91,6 +91,13 @@ In the main windows the new device **Lattice FTUSB Interface cable (Interface 0)
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-8.png)
 
+Click on the arrows to select the **libusbK driver** 
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-9.png)
+
+and click on the **Replace Driver** button. The driver installation will start
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-10.png)
 
 ## Running find_all.exe program
 
