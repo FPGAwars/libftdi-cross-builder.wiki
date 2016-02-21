@@ -83,6 +83,11 @@ Initially no devices are listed. Select the **option** menu and click on the "**
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-6.png)
 
+
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-7.png)
+
+
 ## Running find_all.exe program
 
 # Links
