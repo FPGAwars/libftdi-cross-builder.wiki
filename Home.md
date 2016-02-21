@@ -87,6 +87,10 @@ In this example, **11 devices** have been found. Now click on the driver bar and
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-7.png)
 
+In the main windows the new device **Lattice FTUSB Interface cable (Interface 0)** is shown
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-8.png)
+
 
 ## Running find_all.exe program
 
