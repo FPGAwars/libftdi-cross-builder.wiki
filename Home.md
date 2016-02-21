@@ -13,8 +13,20 @@ It has been tested on a **Ubuntu 15.10** machine
 Follow these steps:
 
 * **Clone the libftdi-cross-builder repo**:
+```
+$ git clone https://github.com/bqlabs/libftdi-cross-builder.git
+```
 
+* **Enter into the libusb-cross-builder directory**:
+```
+$ cd libftdi-cross-builder
+```
 
+* **Execute the script fro cross-compiling**:
+```
+$ bash crossbuild.sh
+```
+After some time, the package **libftdi-windows-1.tar.gz** will be generated in working directory, as well as the **find_all.exe** testing program
 
 ***
 
