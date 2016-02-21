@@ -58,6 +58,8 @@ We need to **install the drivers** in order to make it work correctly
 
 ## Driver installation
 
+We will use [Zadig](http://zadig.akeo.ie/), an opensource Windows application that installs generic USB drivers easily. You can download the executable from [this link](https://github.com/bqlabs/libftdi-cross-builder/raw/master/driver/zadig_2.2.exe)
+
 ## Running find_all.exe program
 
 # Links
