@@ -117,4 +117,8 @@ Lanzamos máquina virtual:
 ```
 $ bash windows.sh 1 11
 ```
+Zadig is not able to find the device. There are no USB devices on the list to select. I tried to create a new one, with the 0403:6010 id but no luck :-(  
+
+My only hope is to test it on a real winwos machine, just in case...
+
 
