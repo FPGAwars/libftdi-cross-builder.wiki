@@ -43,6 +43,16 @@ Number of FTDI devices found: 0
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-1.png)
 
+If the icestick board (or any other ftdi device) is connected and the program is execute again, the following message will be obtained:
+
+```
+C:\Users\smith>find_all
+Number of FTDI devices found: 1
+Checking device: 0
+ftdi_usb_get_strings failed: -4 (libusb_open() failed)
+```
+
+![]()
 
 ## Driver installation
 
@@ -55,31 +65,6 @@ Number of FTDI devices found: 0
 
 
 ***
-
-
-
-``` bash 
-$ ./find_all  
-Number of FTDI devices found: 0
-```
-(icestick inserted)
-
-```bash
-$ ./find_all
-Number of FTDI devices found: 1
-Checking device: 0
-Manufacturer: Lattice, Description: Lattice FTUSB Interface Cable
-```
-
-# Cross compilation
-
-$ sudo apt-get install mingw-w64 mingw-w64-tools
-
-$ cmake  -DCMAKE_TOOLCHAIN_FILE=toolchain-mingw32.cmake  -DCMAKE_INSTALL_PREFIX="$HOME/.win"  ..
-
-Compiling the example (find_all):
-
-x86_64-w64-mingw32-gcc find_all.c -o find_all.exe -I ../src -L $HOME/.win/lib -L $HOME/.win/libusb/lib -static -lftdi1 -lusb-1.0
 
 # Problems
 
