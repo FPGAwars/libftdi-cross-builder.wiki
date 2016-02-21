@@ -52,7 +52,7 @@ Checking device: 0
 ftdi_usb_get_strings failed: -4 (libusb_open() failed)
 ```
 
-![]()
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-2.png)
 
 ## Driver installation
 
