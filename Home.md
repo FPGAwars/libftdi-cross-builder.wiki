@@ -30,6 +30,19 @@ After some time, the package **libftdi-windows-1.tar.gz** will be generated in w
 
 # Testing on Windows 7
 
+We will test the **find_all.exe** program. Copy it to your home in your windows 7 machine
+
+## Running find_all.exe the first time
+
+Execute the **find_all.exe** program. If there are **no FTDI devices connected**, you should get the following message:
+
+```
+C:\Users\smith>find_all
+Number of FTDI devices found: 0
+```
+
+![]()
+
 ## Driver installation
 
 ## Running find_all.exe program
