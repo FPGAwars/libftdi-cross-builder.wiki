@@ -61,11 +61,11 @@ We need to **install the drivers** in order to make it work correctly
 
 Connect the icestick board and open de device manager. 
 
-()[https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-1.png]
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-1.png)
 
 Under the category "**universal serial bus controllers**" you should see two new controllers: **USB serial converter A and B**
 
-()[https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-2.png]
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-2.png)
 
 We will use [Zadig](http://zadig.akeo.ie/), an opensource Windows application that installs generic USB drivers easily. You can download the executable from [this link](https://github.com/bqlabs/libftdi-cross-builder/raw/master/driver/zadig_2.2.exe)
 
