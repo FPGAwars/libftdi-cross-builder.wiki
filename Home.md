@@ -1,9 +1,12 @@
-Welcome to the libftdi-cross-builder wiki!
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/libftdi-logo.png)
 
-TODO
+# LibFTDI Cross-builder
 
 [Libftdi](http://www.intra2net.com/en/developer/libftdi/)  
 
+***
+
+# DRAFTs
 # Normal compilation
 
 
