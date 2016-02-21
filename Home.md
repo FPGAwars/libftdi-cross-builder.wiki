@@ -43,7 +43,7 @@ Number of FTDI devices found: 0
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-1.png)
 
-If the icestick board (or any other ftdi device) is connected and the program is execute again, the following message will be obtained:
+If the **icestick board** (or any other ftdi device) **is connected** and the program is execute again, the following message will be obtained:
 
 ```
 C:\Users\smith>find_all
