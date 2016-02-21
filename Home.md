@@ -107,7 +107,13 @@ The **Zadig main windows** should be like this:
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-12.png)
 
+Go to the **device manager** to check that the driver is working. There **USB converter A** should have disappear and the new **Lattice FTUSB Interface Cable (Interface 0)** is a new device under the category **libusbK USB devices**
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-13.png)
+
 ## Running find_all.exe program
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-14.png)
 
 # Links
 
