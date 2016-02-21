@@ -64,4 +64,10 @@ Connecting a zum board
 $ lsusb | grep FT
 Bus 001 Device 010: ID 0403:6001 Future Technology Devices International, Ltd FT232 USB-Serial (UART) IC
 ```
-
+Information retrieved from a Linux host (ftdi example program)
+```
+$ ./find_all 
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: FTDI, Description: FT232R USB UART
+```
