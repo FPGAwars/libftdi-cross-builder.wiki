@@ -121,4 +121,15 @@ Zadig is not able to find the device. There are no USB devices on the list to se
 
 My only hope is to test it on a real winwos machine, just in case...
 
+En ordenador real:
 
+yeah! It seems to work. Zadig detect the ftdi. I've selected the libusbK driver. Then the find_all is executed sucessfully:
+
+```
+C:\Users\startic\find_all-static.exe
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Lattice. Description: Lattice FTUSB Interface Cable
+
+C:\User\startic>
+```
