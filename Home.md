@@ -103,3 +103,8 @@ Manufacturer: FTDI, Description: FT232R USB UART
 ```
 
 GENIAL!!!!!!!!!!!!!!!!  :-)  
+
+## Probando con icestick
+
+Desconecto la zum y voy a probar lo mismo pero con la icestick
+
