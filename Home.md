@@ -80,3 +80,12 @@ Number of FTDI devices found: 1
 checking device: 0
 ftdi_usb_get_strings failed: -4 (libusb_open() failed)
 ```
+
+## Test 1: Adafruit instructions
+
+I am going to follow these adafruits intructions:
+
+https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup
+
+
+
