@@ -99,6 +99,14 @@ and click on the **Replace Driver** button. The driver installation will start
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-10.png)
 
+After some time, the **installation is finished**. Press the close button
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-11.png)
+
+The Zadig main windows should be like this:
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-12.png)
+
 ## Running find_all.exe program
 
 # Links
