@@ -54,6 +54,8 @@ ftdi_usb_get_strings failed: -4 (libusb_open() failed)
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-2.png)
 
+We need to **install the drivers** in order to make it work correctly
+
 ## Driver installation
 
 ## Running find_all.exe program
@@ -68,16 +70,6 @@ ftdi_usb_get_strings failed: -4 (libusb_open() failed)
 
 # Problems
 
-When executing the find_all.exe (static version) with the icestick board connected, this error message is generated:
-
-```
-C:\Users\startic>find_all.exe
-Number of FTDI devices found: 1
-checking device: 0
-ftdi_usb_get_strings failed: -4 (libusb_open() failed)
-
-C:\Users\startic>
-```
 Reading this:
 https://www.ruby-forum.com/topic/3961426
 It seems there is a window driver problem. They suggest to use the application libwdi to load the proper windows drivers
