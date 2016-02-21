@@ -135,3 +135,6 @@ C:\User\startic>
 ```
 # Testing the iceprog cross-compilation
 
+$ x86_64-w64-mingw32-gcc -MD -O0 -Wall -std=c99 -I $HOME/.win/include/libftdi1 -c -o iceprog.o iceprog.c
+$ x86_64-w64-mingw32-gcc -o iceprog.exe  iceprog.o  -static -L $HOME/.win/lib -L $HOME/.win/libusb/lib  -lftdi1 -lusb-1.0
+
