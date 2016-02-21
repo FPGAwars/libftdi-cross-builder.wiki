@@ -138,3 +138,27 @@ C:\User\startic>
 $ x86_64-w64-mingw32-gcc -MD -O0 -Wall -std=c99 -I $HOME/.win/include/libftdi1 -c -o iceprog.o iceprog.c  
 $ x86_64-w64-mingw32-gcc -o iceprog.exe  iceprog.o  -static -L $HOME/.win/lib -L $HOME/.win/libusb/lib  -lftdi1 -lusb-1.0  
 
+Yes!!!!  It works!!!!  I've upload the first .bin bitstream from windows to the icestick lattice, using only libre-software!!!!
+
+```
+C:\Users\startic> iceprog leds.bin
+init...
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x12 0x67 0x21 0x23 0x00 0x21 0x00 0x43 0x04 0x11 0x11 0x5F 0x7D
+file size: 32220
+erase 64kb sector at 0x000000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+
+C:\Users\startic>
+```
+
+
+```
+
+
