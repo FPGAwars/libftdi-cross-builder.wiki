@@ -41,7 +41,8 @@ C:\Users\smith>find_all
 Number of FTDI devices found: 0
 ```
 
-![]()
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-1.png)
+
 
 ## Driver installation
 
