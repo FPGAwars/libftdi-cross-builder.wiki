@@ -57,3 +57,7 @@ It seems there is a window driver problem. They suggest to use the application l
 This application is located here:
 https://github.com/pbatard/libwdi
 
+# Notes
+
+Connecting a zum board
+
