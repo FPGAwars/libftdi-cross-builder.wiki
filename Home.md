@@ -57,7 +57,7 @@ ftdi_usb_get_strings failed: -4 (libusb_open() failed)
 We need to **install the drivers** in order to make it work correctly
 
 ## Driver installation
-(**NOTE**: I have not been able to make it work on a QEMU virtual machine. Only on real Window 7 machines)
+(**NOTE**: _I have not been able to make it work on a QEMU virtual machine. Only on real Window 7 machines_)
 
 We will use [Zadig](http://zadig.akeo.ie/), an opensource Windows application that installs generic USB drivers easily. You can download the executable from [this link](https://github.com/bqlabs/libftdi-cross-builder/raw/master/driver/zadig_2.2.exe)
 
