@@ -67,7 +67,15 @@ Under the category "**universal serial bus controllers**" you should see two new
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-2.png)
 
-We will use [Zadig](http://zadig.akeo.ie/), an opensource Windows application that installs generic USB drivers easily. You can download the executable from [this link](https://github.com/bqlabs/libftdi-cross-builder/raw/master/driver/zadig_2.2.exe)
+In the "**devices and printers**" panel you should see the new device "**Lattice FTUSB Interface cable**"
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-3.png)
+
+If you click on the device, you will see all their properties
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-4.png)
+
+We will use [Zadig](http://zadig.akeo.ie/), an opensource Windows application that installs generic USB drivers easily. You can download the executable from [this link](https://github.com/bqlabs/libftdi-cross-builder/raw/master/driver/zadig_2.2.exe). Execute Zadig
 
 
 
