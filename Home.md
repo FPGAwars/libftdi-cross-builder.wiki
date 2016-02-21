@@ -1,8 +1,10 @@
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/libftdi-logo.png)
 
-# LibFTDI Cross-builder
+# LibFTDI Cross-builder 
 
-[Libftdi](http://www.intra2net.com/en/developer/libftdi/)  
+[Libftdi](http://www.intra2net.com/en/developer/libftdi/) is an **open source library** to talk to **FTDI** chips: FT232BM, FT245BM, FT2232C, FT2232D, FT245R, FT232H and FT230X including the popular bitbang mode. The library is linked with your program in userspace, no kernel driver required.
+
+We will compiled it for Windows machines, from a Linux computer. The package **libftdi-windows-1.tar.gz** will be generated, as well as the **find_all.exe** program example for testing
 
 ***
 
