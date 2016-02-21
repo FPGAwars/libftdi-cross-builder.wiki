@@ -71,7 +71,7 @@ In the "**devices and printers**" panel you should see the new device "**Lattice
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-3.png)
 
-If you click on the device, you will see all their properties
+If you click on the device, you will see **all their properties**
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-4.png)
 
