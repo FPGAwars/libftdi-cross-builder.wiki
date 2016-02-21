@@ -71,3 +71,12 @@ Number of FTDI devices found: 1
 Checking device: 0
 Manufacturer: FTDI, Description: FT232R USB UART
 ```
+
+In windows (virtual machine) the same error than icestick is gotten:
+
+```bash
+smith@smith-PC ~
+Number of FTDI devices found: 1
+checking device: 0
+ftdi_usb_get_strings failed: -4 (libusb_open() failed)
+```
