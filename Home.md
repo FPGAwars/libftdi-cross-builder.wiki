@@ -130,73 +130,12 @@ Your **system is ready** for executing program that uses the **libftdi library**
 
 * [Adafruit: Instructions for installing the FTDI drivers](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup)
 * [Problem with libusb on windows](https://www.ruby-forum.com/topic/3961426)
-* [libwdi](https://github.com/pbatard/libwdi)
-
-***
-
-# Problems
-
-Reading this:
-https://www.ruby-forum.com/topic/3961426
-It seems there is a window driver problem. They suggest to use the application libwdi to load the proper windows drivers
-
-This application is located here:
-https://github.com/pbatard/libwdi
+* [libwdi](https://github.com/pbatard/libwdi):  Windows Driver Installer library for USB devices 
 
 
-## Test 1: Adafruit instructions
+# Notes for the future
 
-I am going to follow these adafruits intructions:
-
-https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup
-
-* Step 1: Download the zadig software:
-
-http://zadig.akeo.ie/
-
-I download (update 2016.01.22) zadig for windows vista or later: zadig_2.2.exe  
-I follow the instructions. I install the libusbK driver  
-Then i run find_all again:
-
-```
-$ ./find_all.exe
-Number of FTDI devices found: 1
-Checking device: 0
-Manufacturer: FTDI, Description: FT232R USB UART
-```
-
-GENIAL!!!!!!!!!!!!!!!!  :-)  
-
-## Probando con icestick
-
-Desconecto la zum y voy a probar lo mismo pero con la icestick
-
-```
-$ lsusb | grep FT
-Bus 001 Device 011: ID 0403:6010 Future Technology Devices International, Ltd FT2232C Dual USB-UART/FIFO IC
-```
-Lanzamos máquina virtual:
-
-```
-$ bash windows.sh 1 11
-```
-Zadig is not able to find the device. There are no USB devices on the list to select. I tried to create a new one, with the 0403:6010 id but no luck :-(  
-
-My only hope is to test it on a real winwos machine, just in case...
-
-En ordenador real:
-
-yeah! It seems to work. Zadig detect the ftdi. I've selected the libusbK driver. Then the find_all is executed sucessfully:
-
-```
-C:\Users\startic\find_all-static.exe
-Number of FTDI devices found: 1
-Checking device: 0
-Manufacturer: Lattice. Description: Lattice FTUSB Interface Cable
-
-C:\User\startic>
-```
-# Testing the iceprog cross-compilation
+## Testing the iceprog cross-compilation
 
 $ x86_64-w64-mingw32-gcc -MD -O0 -Wall -std=c99 -I $HOME/.win/include/libftdi1 -c -o iceprog.o iceprog.c  
 $ x86_64-w64-mingw32-gcc -o iceprog.exe  iceprog.o  -static -L $HOME/.win/lib -L $HOME/.win/libusb/lib  -lftdi1 -lusb-1.0  
@@ -222,6 +161,5 @@ C:\Users\startic>
 ```
 
 
-```
 
 
