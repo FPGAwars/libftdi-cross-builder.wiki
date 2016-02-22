@@ -113,6 +113,15 @@ Go to the **device manager** to check that the driver is working. There **USB co
 
 ## Running find_all.exe program
 
+Now it is time to test again the **find_all.exe** program. Open the command line interface an execute it. You should see the following output:
+
+```
+C:\Users\smith>find_all
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Lattice. Description: Lattice FTUSB Interface Cable
+```
+
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-14.png)
 
 # Links
