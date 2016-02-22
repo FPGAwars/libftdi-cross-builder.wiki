@@ -124,9 +124,11 @@ Manufacturer: Lattice. Description: Lattice FTUSB Interface Cable
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-14.png)
 
+Your **system is ready** for executing program that uses the **libftdi library**. For example the icestorm toolchain for working with FPGAs on the icestick board
+
 # Links
 
-
+* [Adafruit](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup)
 
 
 
@@ -141,29 +143,6 @@ It seems there is a window driver problem. They suggest to use the application l
 This application is located here:
 https://github.com/pbatard/libwdi
 
-# Notes
-
-Connecting a zum board
-```
-$ lsusb | grep FT
-Bus 001 Device 010: ID 0403:6001 Future Technology Devices International, Ltd FT232 USB-Serial (UART) IC
-```
-Information retrieved from a Linux host (ftdi example program)
-```
-$ ./find_all 
-Number of FTDI devices found: 1
-Checking device: 0
-Manufacturer: FTDI, Description: FT232R USB UART
-```
-
-In windows (virtual machine) the same error than icestick is gotten:
-
-```bash
-smith@smith-PC ~
-Number of FTDI devices found: 1
-checking device: 0
-ftdi_usb_get_strings failed: -4 (libusb_open() failed)
-```
 
 ## Test 1: Adafruit instructions
 
