@@ -30,6 +30,12 @@ $ bash crossbuild.sh
 ```
 After some time, the package **libftdi-windows-1.tar.gz** will be generated in working directory, as well as the **find_all.exe** testing program
 
+if you execute the **crossclean.sh** script **all the files** generated when building **will be erased**
+
+```
+$ bash crossclean.sh
+```
+
 # Testing on Windows 7
 
 We will test the **find_all.exe** program. Copy it to your home in your windows 7 machine
