@@ -126,6 +126,16 @@ Manufacturer: Lattice. Description: Lattice FTUSB Interface Cable
 
 Your **system is ready** for executing program that uses the **libftdi library**. For example the icestorm toolchain for working with FPGAs on the icestick board
 
+## Author
+
+* Juan González-Gómez (Obijuan)
+
+## License
+
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/bq-logo-cc-sa-small-150px.png)
+
+Licensed under  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
 # Links
 
 * [Adafruit: Instructions for installing the FTDI drivers](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup)
