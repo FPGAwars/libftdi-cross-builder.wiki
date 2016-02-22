@@ -32,7 +32,7 @@ After some time, the packages **libftdi-windows-x.tar.gz**, **libftdi-windows-x.
 
 ## Cleaning
 
-if you execute the **crossclean.sh** script **all the files** generated when building **will be erased**
+if you execute the **crossclean.sh** script **all the files** generated when building including the final packages **will be erased**
 
 ```
 $ bash crossclean.sh
