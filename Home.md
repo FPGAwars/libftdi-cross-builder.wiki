@@ -59,11 +59,7 @@ We need to **install the drivers** in order to make it work correctly
 ## Driver installation
 (**NOTE**: _I have not been able to make it work on a QEMU virtual machine. Only on real Window 7 machines_)
 
-Connect the icestick board and open de device manager. 
-
-![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-example-1.png)
-
-Under the category "**universal serial bus controllers**" you should see two new controllers: **USB serial converter A and B**
+Connect the icestick board and open de device manager. Under the category "**universal serial bus controllers**" you should see two new controllers: **USB serial converter A and B**
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/ftdi-driver-2.png)
 
