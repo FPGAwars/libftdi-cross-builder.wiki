@@ -28,7 +28,7 @@ $ cd libftdi-cross-builder
 ```
 $ bash crossbuild.sh
 ```
-After some time, the package **libftdi-windows-1.tar.gz** will be generated in working directory, as well as the **find_all.exe** testing program
+After some time, the packages **libftdi-windows-x.tar.gz**, **libftdi-windows-x.zip** and **find_all-example-windows-1.zip**  will be generated in the working directory
 
 if you execute the **crossclean.sh** script **all the files** generated when building **will be erased**
 
