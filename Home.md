@@ -12,6 +12,8 @@ It has been tested on a **Ubuntu 15.10** machine
 
 Follow these steps:
 
+* **Cross-compile and install the libusb library**: [Follow this instructions](https://github.com/bqlabs/libusb-cross-builder/wiki)
+
 * **Clone the libftdi-cross-builder repo**:
 ```
 $ git clone https://github.com/bqlabs/libftdi-cross-builder.git
@@ -22,7 +24,7 @@ $ git clone https://github.com/bqlabs/libftdi-cross-builder.git
 $ cd libftdi-cross-builder
 ```
 
-* **Execute the script fro cross-compiling**:
+* **Execute the script for cross-compiling**:
 ```
 $ bash crossbuild.sh
 ```
