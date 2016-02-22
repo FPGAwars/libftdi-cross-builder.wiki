@@ -128,9 +128,9 @@ Your **system is ready** for executing program that uses the **libftdi library**
 
 # Links
 
-* [Adafruit](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup)
-
-
+* [Adafruit: Instructions for installing the FTDI drivers](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup)
+* [Problem with libusb on windows](https://www.ruby-forum.com/topic/3961426)
+* [libwdi](https://github.com/pbatard/libwdi)
 
 ***
 
