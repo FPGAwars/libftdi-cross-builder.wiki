@@ -30,11 +30,14 @@ $ bash crossbuild.sh
 ```
 After some time, the packages **libftdi-windows-x.tar.gz**, **libftdi-windows-x.zip** and **find_all-example-windows-1.zip**  will be generated in the working directory
 
+## Cleaning
+
 if you execute the **crossclean.sh** script **all the files** generated when building **will be erased**
 
 ```
 $ bash crossclean.sh
 ```
+
 
 # Testing on Windows 7
 
