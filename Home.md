@@ -141,7 +141,8 @@ Licensed under  [Creative Commons Attribution-ShareAlike 4.0 International Licen
 * [Adafruit: Instructions for installing the FTDI drivers](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup)
 * [Problem with libusb on windows](https://www.ruby-forum.com/topic/3961426)
 * [libwdi](https://github.com/pbatard/libwdi):  Windows Driver Installer library for USB devices 
-
+* [Running libFTDI under Windows](http://embedded-funk.net/running-libftdi-under-windows/)
+* [libftdi1-1.1 Windows Binary Download](http://developer.intra2net.com/mailarchive/html/libftdi/2014/msg00060.html)
 
 # Notes for the future
 
