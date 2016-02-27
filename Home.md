@@ -29,20 +29,25 @@ $ git clone https://github.com/bqlabs/libftdi-cross-builder.git
 $ cd libftdi-cross-builder
 ```
 
-* **Execute the script for cross-compiling**:
-```
-$ bash crossbuild.sh
-```
-After some time, the packages **libftdi-windows-x.tar.gz**, **libftdi-windows-x.zip** and **find_all-example-windows-1.zip**  will be generated in the working directory
+* **Depending on the target platform, execute the corresponding build script**:
+
+|   Platform       |   Execute
+|------------------|------------
+| Windows 64 bits  |  $ bash build-windows_x86_64.sh
+| Windows 32 bits  |  $ bash build-windows_i386.sh
+| Linux 32 bits    |  $ bash build-linux_i686.sh
+
+After some time, the packages **libftdi-ARCH-x.tar.gz**, **libftdi-ARCH-x.zip** and **find_all-example-ARCH-x.zip** will be generated in the **package directory** (where ARCH is the target platform and x the version)
 
 ## Cleaning
 
-if you execute the **crossclean.sh** script **all the files** generated when building including the final packages **will be erased**
+Execute the **clean scripts** for deleting all the packages and intermediate files generated:
 
-```
-$ bash crossclean.sh
-```
-
+|   Platform       |   Execute
+|------------------|------------
+| Windows 64 bits  |  $ bash clean-windows_x86_64.sh
+| Windows 32 bits  |  $ bash clean-windows_i386.sh
+| Linux 32 bits    |  $ bash clean-linux_i686.sh
 
 # Testing on Windows 7
 
