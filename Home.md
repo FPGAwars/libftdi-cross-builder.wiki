@@ -138,9 +138,20 @@ Manufacturer: Lattice. Description: Lattice FTUSB Interface Cable
 
 Your **system is ready** for executing program that uses the **libftdi library**. For example the icestorm toolchain for working with FPGAs on the icestick board
 
+## More tests
+* [**2016-Feb-26**]: **Pablo Clemente** and **GianLuca Pugliesse** tested it on Windows 7 64-bits. Ok. Thanks!
+* [**2016-feb-27**]: **Carlos díaz** tested it on Windows 10, 64-bits. Thanks!
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Carlos-diaz-latticeFound.png)
+
 ## Author
 
 * Juan González-Gómez (Obijuan)
+
+## Credits
+* **Pablo Clemente** (Paclema). Testing. Thanks! 
+* **GianLuca Publiesse**. Testing. Thanks!
+* **Carlos Díaz**. Testing. Thanks!
 
 ## License
 
