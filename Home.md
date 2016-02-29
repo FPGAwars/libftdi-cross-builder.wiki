@@ -149,7 +149,7 @@ Your **system is ready** for executing program that uses the **libftdi library**
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Carlos-diaz-latticeFound.png)
 
-* [**2016-Feb-28**]: **Cristóbal Bueno** tested it on Windows 10, 64-bits. Thanks!
+* [**2016-Feb-28**]: **Cristóbal Bueno** tested it on Windows 8.1 64-bits. Thanks!
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Cristobal-bueno-ftdi-1.jpg)
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Cristobal-Bueno-2.jpg)
