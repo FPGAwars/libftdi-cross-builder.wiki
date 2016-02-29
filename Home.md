@@ -145,9 +145,11 @@ Your **system is ready** for executing program that uses the **libftdi library**
 
 ## More tests
 * [**2016-Feb-26**]: **Pablo Clemente** and **GianLuca Pugliesse** tested it on Windows 7 64-bits. Ok. Thanks!
-* [**2016-feb-27**]: **Carlos díaz** tested it on Windows 10, 64-bits. Thanks!
+* [**2016-Feb-27**]: **Carlos díaz** tested it on Windows 10, 64-bits. Thanks!
 
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Carlos-diaz-latticeFound.png)
+
+* [**2016-Feb-28**]: **Cristóbal Bueno** tested it on Windows 10, 64-bits. Thanks!
 
 ## Author
 
@@ -157,6 +159,7 @@ Your **system is ready** for executing program that uses the **libftdi library**
 * **Pablo Clemente** (Paclema). Testing. Thanks! 
 * **GianLuca Publiesse**. Testing. Thanks!
 * **Carlos Díaz**. Testing. Thanks!
+* **Cristóbal bueno**. Testing. Thanks!
 
 ## License
 
