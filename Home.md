@@ -55,7 +55,7 @@ We will test the **find_all.exe** program. Copy it to your home in your windows 
 
 ## Running find_all.exe the first time
 
-Execute the **find_all.exe** program. If there are **no FTDI devices connected**, you should get the following message:
+Execute the **find_all.exe** program ([Download this package](https://github.com/bqlabs/libftdi-cross-builder/releases/download/v0.2/find_all-example-windows_i386-2.zip)). If there are **no FTDI devices connected**, you should get the following message:
 
 ```
 C:\Users\smith>find_all
@@ -130,7 +130,7 @@ Go to the **device manager** to check that the driver is working. There **USB co
 
 ## Running find_all.exe program
 
-Now it is time to test again the **find_all.exe** program. Open the command line interface an execute it. You should see the following output:
+Now it is time to test again the **find_all.exe** program ([Download this package](https://github.com/bqlabs/libftdi-cross-builder/releases/download/v0.2/find_all-example-windows_i386-2.zip)). Open the command line interface an execute it. You should see the following output:
 
 ```
 C:\Users\smith>find_all
