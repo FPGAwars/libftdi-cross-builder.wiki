@@ -151,6 +151,10 @@ Your **system is ready** for executing program that uses the **libftdi library**
 
 * [**2016-Feb-28**]: **Cristóbal Bueno** tested it on Windows 10, 64-bits. Thanks!
 
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Cristobal-bueno-ftdi-1.jpg)
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Cristobal-Bueno-2.jpg)
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Cristobal-bueno-3.jpg)
+
 ## Author
 
 * Juan González-Gómez (Obijuan)
