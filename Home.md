@@ -155,6 +155,12 @@ Your **system is ready** for executing program that uses the **libftdi library**
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Cristobal-Bueno-2.jpg)
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/Cristobal-bueno-3.jpg)
 
+* [**2016-March-05**]: **Eladio Delgado** tested it on windows 7 - 64 bits. Thanks!
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-icestick-w7-Eladio-Delgado-1.png)
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-icestick-w7-Eladio-Delgado-2.png)
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-icestick-w7-Eladio-Delgado-3.png)
+
 ## Author
 
 * Juan González-Gómez (Obijuan)
