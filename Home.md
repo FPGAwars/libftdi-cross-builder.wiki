@@ -164,8 +164,14 @@ Your **system is ready** for executing program that uses the **libftdi library**
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-icestick-w7-Eladio-Delgado-3.png)
 
 # Testing on ubuntu phone
-TODO
 
+* Executing **find_all** program when the Icezum Alambra is connected:
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-ubuntu-phone-1.jpg)
+
+* The information shown is:
+
+![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-ubuntu-phone-2.png)
 
 # Author
 
