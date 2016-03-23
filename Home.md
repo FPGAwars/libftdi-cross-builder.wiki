@@ -163,18 +163,22 @@ Your **system is ready** for executing program that uses the **libftdi library**
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-icestick-w7-Eladio-Delgado-2.png)
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-icestick-w7-Eladio-Delgado-3.png)
 
-## Author
+# Testing on ubuntu phone
+TODO
+
+
+# Author
 
 * Juan González-Gómez (Obijuan)
 
-## Credits
+# Credits
 * **Pablo Clemente** (Paclema). Testing. Thanks! 
 * **GianLuca Publiesse**. Testing. Thanks!
 * **Carlos Díaz**. Testing. Thanks!
 * **Cristóbal bueno**. Testing. Thanks!
 * **Eladio Delgado**. Testing. Thanks!
 
-## License
+# License
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/bq-logo-cc-sa-small-150px.png)
 
