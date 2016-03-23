@@ -4,7 +4,7 @@
 
 [Libftdi](http://www.intra2net.com/en/developer/libftdi/) is an **open source library** to talk to **FTDI** chips: FT232BM, FT245BM, FT2232C, FT2232D, FT245R, FT232H and FT230X including the popular bitbang mode. The library is linked with your program in userspace, no kernel driver required.
 
-We will compiled it for Windows machines, from a Linux computer. The package **libftdi-windows-1.tar.gz** will be generated, as well as the **find_all.exe** program example for testing
+We will compiled it for differente archs (Windows machines, Linux 32 bits, Ubuntu Phone...) from a Linux computer. The package libftdi-arch-x.tar.gz will be generated (as well as a program example for testing)
 
 # Cross-compiling the libusb library
 
