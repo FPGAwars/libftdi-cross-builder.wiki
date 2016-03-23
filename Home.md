@@ -36,18 +36,20 @@ $ cd libftdi-cross-builder
 | Windows 64 bits  |  $ bash build-windows_x86_64.sh
 | Windows 32 bits  |  $ bash build-windows_i386.sh
 | Linux 32 bits    |  $ bash build-linux_i686.sh
+| Ubuntu phone     |  $ bash build-ubuntu-phone_armhf.sh
 
 After some time, the packages **libftdi-ARCH-x.tar.gz**, **libftdi-ARCH-x.zip** and **find_all-example-ARCH-x.zip** will be generated in the **package directory** (where ARCH is the target platform and x the version)
 
 ## Cleaning
 
-Execute the **clean scripts** for deleting all the packages and intermediate files generated:
 
-|   Platform       |   Execute
-|------------------|------------
-| Windows 64 bits  |  $ bash clean-windows_x86_64.sh
-| Windows 32 bits  |  $ bash clean-windows_i386.sh
-| Linux 32 bits    |  $ bash clean-linux_i686.sh
+
+Execute the same build script with the **target clean** for deleting all the packages and intermediate files generated.
+Example:
+
+```
+$ bash build-windows_x86_64.sh clean
+```
 
 # Testing on Windows 7
 
