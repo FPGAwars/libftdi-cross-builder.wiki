@@ -188,6 +188,7 @@ Your **system is ready** for executing program that uses the **libftdi library**
 * **Carlos Díaz**. Testing. Thanks!
 * **Cristóbal bueno**. Testing. Thanks!
 * **Eladio Delgado**. Testing. Thanks!
+* **Sebastián Gallardo**. Testing. Thanks!
 
 # License
 
