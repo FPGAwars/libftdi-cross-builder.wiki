@@ -164,6 +164,7 @@ Your **system is ready** for executing program that uses the **libftdi library**
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-testing-icestick-w7-Eladio-Delgado-3.png)
 
 * [**2016-March-23**]: **Sebastián Gallardo** tested it on Windows 7 - 32 bits. Thanks!
+
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-Sebastian-gallardo-1.png)
 ![](https://github.com/bqlabs/libftdi-cross-builder/raw/master/doc/find_all-Sebastian-gallardo-2.png)
 
