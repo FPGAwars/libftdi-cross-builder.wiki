@@ -130,6 +130,8 @@ Go to the **device manager** to check that the driver is working. There **USB co
 
 ![](https://github.com/FPGAwars/libftdi-cross-builder/raw/master/doc/ftdi-driver-13.png)
 
+### NOTE: Windows 10 + USB 3.0 requires also to install **libusb-win32** or **libusbK** to **Lattice FTUSB Interface Cable (Interface 1)**
+
 ## Running find_all.exe program
 
 Now it is time to test again the **find_all.exe** program ([Download this package](https://github.com/FPGAwars/libftdi-cross-builder/releases/download/v0.2/find_all-example-windows_i386-2.zip)). Open the command line interface an execute it. You should see the following output:
