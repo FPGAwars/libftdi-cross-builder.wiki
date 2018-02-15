@@ -130,7 +130,7 @@ Go to the **device manager** to check that the driver is working. There **USB co
 
 ![](https://github.com/FPGAwars/libftdi-cross-builder/raw/master/doc/ftdi-driver-13.png)
 
-**NOTE**: **Windows 10 + USB 3.0** requires also to install **libusb-win32** or **libusbK** to **Lattice FTUSB Interface Cable (Interface 1)**
+**NOTE**: **Windows 10 + USB 3.0**: If find_all does not work after installing to interface 0, try to install to interface 1 as well. However please note that installing to interface 1 breaks libftdi/libusb on some systems
 
 ## Running find_all.exe program
 
